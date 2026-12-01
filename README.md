@@ -1,5 +1,7 @@
 ![test](https://github.com/jdz-green/evidence-scout/actions/workflows/test.yml/badge.svg)
 
+**Submitted to the Cortensor Agent Hackathon #5:** <https://dorahacks.io/build/52787>
+
 # Evidence Scout — a small OpenMinion agent
 
 Turns one URL into a dated evidence note: two quoted facts with their exact numbers, plus one line saying
