@@ -22,6 +22,12 @@ The note file is shaped like the evidence notes used for Delphi: the URL, the re
 quoted facts, and the caveat. The agent pins `session_id="evidence-scout"` because the default session
 carries brain state that makes later runs refuse (see BUGS.md #6).
 
+## Design notes on the SDK
+
+`DESIGN-NOTES.md` records five concrete pieces of feedback about OpenMinion 0.1 (stateful default session,
+unresettable refusals, the `no_proxy` parsing bug, scope documentation, and thin diagnostics), each with the
+reproduction we hit.
+
 ## Demo
 
 A 29-second walkthrough: https://youtu.be/FlpedyFJ7Nw
